@@ -1,19 +1,18 @@
 # NFIL3-RNAseq-Machine-Learning
-Machine learning analysis of RNA-seq data from Nfil3 WT and KO mouse hematopoietic populations (HSC, MPP, LMPP, ALP)
 
-Code used to analyse mouse RNA-seq data comparing Nfil3 wild-type (WT) and knock-out (KO) samples in HSC, MPP, LMPP and ALP populations.
+Machine learning analysis of mouse RNA-seq data comparing Nfil3 wild-type (WT) and knock-out (KO) samples in HSC, MPP, LMPP and ALP populations.
 
-Authors: Setare Samizade and Alireza Nasresfahani
+**Authors:** Setare Samizade and Alireza Nasresfahani
 
-##Workflow
-Filtering of low expressed genes and log2(CPM + 1) transformation
-Quantile normalization (exploratory analysis)
-Unsupervised analysis: PCA, UMAP, K-Means
-WT/KO classification with Decision Trees
-Ensemble models: Bagging, Random Forest, Extra Trees, AdaBoost, Voting
-Permutation importance and repeated cross-validation
-Cell identity: Random Forest trained on WT samples, applied to KO samples
-Data
+## Workflow
+
+1. Filtering of low expressed genes and log2(CPM + 1) transformation
+2. Quantile normalization (exploratory analysis)
+3. Unsupervised analysis: PCA, UMAP, K-Means
+4. WT/KO classification with Decision Trees
+5. Ensemble models: Bagging, Random Forest, Extra Trees, AdaBoost, Voting
+6. Permutation importance and repeated cross-validation
+7. Cell identity: Random Forest trained on WT samples, applied to KO samples
 
 ## Data
 
