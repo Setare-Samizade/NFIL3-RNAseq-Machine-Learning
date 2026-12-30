@@ -12,8 +12,6 @@
 # Perform unsupervised analysis using PCA, UMAP and K-Means
 # Classify WT vs KO using Decision Trees and ensemble models
 # Evaluate cell identity of KO samples with a Random Forest trained on WT
-#
-# Data are not publicly available
 
 
 
